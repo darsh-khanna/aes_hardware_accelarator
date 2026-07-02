@@ -1,5 +1,11 @@
 # AES Hardware Accelerator with AXI4-Lite Interface
 
+## Repository Notice
+
+This repository is maintained as a personal portfolio copy of a collaborative project and is shared with the permission of the original repository owner. It has been created to showcase my individual contributions while access to the original repository is being restored.
+
+This repository is intended for educational and portfolio purposes and may temporarily differ from the original collaborative repository.
+
 ## 1. Project Overview
 
 This project implements a **modular AES hardware accelerator** designed for integration into modern SoC platforms using a **memory-mapped AXI4-Lite interface**. The accelerator supports multiple AES modes of operation and is architected to cleanly separate:
